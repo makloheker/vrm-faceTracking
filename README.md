@@ -1,10 +1,15 @@
 # vrm avatar + face tracking
 
-## screenshot
-![vrm](ss/ss.png)
+
 
 ## jalankan dan install
 ```bash
 npm install
 npm run dev
 ```
+
+## tes
+buka di browser 
+http://localhost:5173/
+
+![vrm](ss/ss.png)
